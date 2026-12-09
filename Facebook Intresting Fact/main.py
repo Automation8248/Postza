@@ -11,7 +11,7 @@ WEBHOOK_URL = os.getenv("FACEBOOK_INTRESTING_FACT_WEBHOOK")
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_FAILD_TOKEN")
 TELEGRAM_CHAT_ID = os.getenv("FAILED_CHAT_ID")
 
-# Dynamic Paths setup (Kyunki script ab folder ke andar hai)
+# Dynamic Paths setup
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 VIDEO_FOLDER = os.path.join(BASE_DIR, "Videos")
 TRACK_FILE = os.path.join(BASE_DIR, "track.json")
@@ -19,6 +19,7 @@ TITLE_FILE = os.path.join(BASE_DIR, "title.txt")
 HASHTAG_FILE = os.path.join(BASE_DIR, "hastag.txt")
 
 COOLING_DAYS = 60
+VIDEO_DELETE_DAYS = 7
 VALID_VIDEO_EXTENSIONS = {'.mp4', '.mov', '.avi', '.mkv', '.webm'}
 
 def send_telegram_alert(error_message):
@@ -38,7 +39,7 @@ def send_telegram_alert(error_message):
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/sendMessage"
     payload = {
         "chat_id": TELEGRAM_CHAT_ID,
-        "message_thread_id": 8,  # Apki thread ID
+        "message_thread_id": 8,
         "text": text,
         "parse_mode": "Markdown"
     }
@@ -50,17 +51,22 @@ def send_telegram_alert(error_message):
 
 def load_tracking_data():
     if not os.path.exists(TRACK_FILE):
-        return {"titles": {}, "hashtags": {}}
+        return {"titles": {}, "hashtags": {}, "used_videos": {}}
     
     with open(TRACK_FILE, 'r', encoding='utf-8') as f:
         try:
             data = json.load(f)
         except json.JSONDecodeError:
-            data = {"titles": {}, "hashtags": {}}
+            data = {"titles": {}, "hashtags": {}, "used_videos": {}}
             
     now = datetime.now()
-    cleaned_data = {"titles": {}, "hashtags": {}}
+    cleaned_data = {
+        "titles": {},
+        "hashtags": {},
+        "used_videos": data.get("used_videos", {})
+    }
     
+    # Sirf titles aur hashtags ka 60-day cooling clean karein
     for category in ["titles", "hashtags"]:
         if category in data:
             for item, timestamp_str in data[category].items():
@@ -83,17 +89,21 @@ def get_available_items(filepath, cooling_dict):
         
     return [item for item in items if item not in cooling_dict]
 
-def get_random_video():
+def get_random_video(used_videos_dict):
     if not os.path.exists(VIDEO_FOLDER):
         raise FileNotFoundError(f"Missing folder: {VIDEO_FOLDER}. Please create it and add videos.")
 
     files = os.listdir(VIDEO_FOLDER)
-    videos = [f for f in files if os.path.splitext(f)[1].lower() in VALID_VIDEO_EXTENSIONS]
+    # Sirf valid aur unused videos filter karein
+    videos = [
+        f for f in files
+        if os.path.splitext(f)[1].lower() in VALID_VIDEO_EXTENSIONS
+        and f not in used_videos_dict
+    ]
     
     if not videos:
-        raise ValueError(f"'{VIDEO_FOLDER}' me koi valid video (.mp4, etc.) nahi mili.")
+        raise ValueError(f"'{VIDEO_FOLDER}' me koi naya (unused) video nahi bacha hai.")
         
-    # Return selected filename and full path
     selected_filename = random.choice(videos)
     return selected_filename, os.path.join(VIDEO_FOLDER, selected_filename)
 
@@ -101,23 +111,41 @@ def post_to_webhook(video_filename, title, hashtag):
     if not WEBHOOK_URL:
         raise ValueError("FACEBOOK_INTRESTING_FACT_WEBHOOK environment variable set nahi hai.")
 
-    # GitHub Raw link generate karna (username: Automation8248, repo: Postza, branch: main)
-    # quote() function space ko %20 me convert kar dega (e.g. Facebook%20Intresting%20Fact)
     repo_path = f"Facebook Intresting Fact/Videos/{video_filename}"
     raw_video_url = f"https://raw.githubusercontent.com/Automation8248/Postza/main/{quote(repo_path)}"
 
-    # JSON Payload (Sabhi keys alag-alag hain)
     payload = {
         "video_url": raw_video_url,
         "title": title,
         "hashtag": hashtag
     }
     
-    # JSON bhejne ke liye request.post me `json=payload` use karte hain
     response = requests.post(WEBHOOK_URL, json=payload)
     
     if response.status_code not in [200, 204]:
         raise Exception(f"Webhook failed with status {response.status_code}: {response.text}")
+
+def cleanup_old_videos(tracking_data):
+    """7 din se purane used videos ko folder aur track.json dono se delete karta hai."""
+    now = datetime.now()
+    used_videos = tracking_data.get("used_videos", {})
+    to_remove = []
+
+    for filename, timestamp_str in used_videos.items():
+        used_date = datetime.fromisoformat(timestamp_str)
+        if now - used_date >= timedelta(days=VIDEO_DELETE_DAYS):
+            video_path = os.path.join(VIDEO_FOLDER, filename)
+            if os.path.exists(video_path):
+                try:
+                    os.remove(video_path)
+                    print(f"7+ days old video deleted: {filename}")
+                except Exception as e:
+                    print(f"Error deleting {filename}: {e}")
+                    continue
+            to_remove.append(filename)
+
+    for filename in to_remove:
+        del tracking_data["used_videos"][filename]
 
 def main():
     try:
@@ -133,22 +161,22 @@ def main():
 
         selected_title = random.choice(available_titles)
         selected_hashtag = random.choice(available_hashtags)
-        video_filename, selected_video_path = get_random_video()
+        video_filename, selected_video_path = get_random_video(tracking_data["used_videos"])
         
         print(f"Sending JSON to Webhook for video: {video_filename}")
-        
-        # Webhook par data bhejein
         post_to_webhook(video_filename, selected_title, selected_hashtag)
         
-        # Success hone ke baad track save karein aur local video file delete karein
+        # Webhook success ke baad current items ko track me add karein
         current_time_str = datetime.now().isoformat()
         tracking_data["titles"][selected_title] = current_time_str
         tracking_data["hashtags"][selected_hashtag] = current_time_str
-        save_tracking_data(tracking_data)
+        tracking_data["used_videos"][video_filename] = current_time_str
         
-        # Video file ko repo folder se uda dein taaki next commit me GitHub se bhi delete ho jaye
-        os.remove(selected_video_path)
-        print(f"Successfully posted aur video delete ho gayi: {selected_video_path}")
+        # Webhook success ke baad 7 din se purane used videos check aur delete karein
+        cleanup_old_videos(tracking_data)
+        
+        save_tracking_data(tracking_data)
+        print(f"Successfully posted aur track.json update ho gaya: {video_filename}")
 
     except Exception as e:
         error_msg = str(e)
