@@ -198,3 +198,191 @@ dolphin | Wild dolphins can be spotted year-round in Goa and Odisha waters.
 dolphin | Dolphin watching is a major ecotourism industry worldwide.
 dolphin | Responsible wildlife tours keep boats at a safe distance from pods.
 dolphin | Dolphins remain one of the most intelligent creatures in the ocean.
+whale | Whales are the largest animals to have ever lived on Earth.
+whale | The blue whale is bigger than any known dinosaur.
+whale | Adult blue whales can reach up to 30 meters in length.
+whale | Blue whales can weigh up to 180 metric tons.
+whale | A blue whale's tongue alone can weigh as much as an elephant.
+whale | A blue whale's heart is roughly the size of a small golf cart and weighs about 180 kg.
+whale | A blue whale's heartbeat can be heard from over 3 kilometers away with sonar.
+whale | Whales are warm-blooded mammals that breathe air and nurse their young.
+whale | Whales are divided into two main groups: baleen whales and toothed whales.
+whale | Baleen whales have comb-like keratin plates instead of teeth.
+whale | Baleen plates are made of keratin, the same protein as human fingernails.
+whale | Baleen whales filter massive gulps of water to trap tiny krill and fish.
+whale | Blue, humpback, fin, gray, right, and bowhead whales are baleen whales.
+whale | Toothed whales have teeth and hunt squid, fish, and marine mammals.
+whale | Sperm whales, belugas, narwhals, and beaked whales are toothed whales.
+whale | Baleen whales have two blowholes side by side.
+whale | Toothed whales have only a single blowhole.
+whale | A whale's spout is not solid water, but warm mist condensing in cool air.
+whale | Scientists can identify whale species from the shape and height of their blow.
+whale | A blue whale's spout can shoot up to 9 meters straight into the air.
+whale | Right whales produce a distinctive V-shaped double spout.
+whale | Sperm whales have an angled blow that shoots forward and to the left.
+whale | The sperm whale is the largest toothed predator on Earth.
+whale | Sperm whales have the largest brain of any animal that has ever lived.
+whale | A sperm whale brain weighs about 8 kilograms.
+whale | Sperm whales dive over 2,000 meters deep to hunt giant squid.
+whale | Sperm whales can hold their breath for up to 90 minutes.
+whale | Cuvier's beaked whale holds the mammal diving record at nearly 3,000 meters.
+whale | Cuvier's beaked whales can hold their breath for over 3 hours.
+whale | Bowhead whales are the longest-living mammals on Earth.
+whale | Bowhead whales can live over 200 years.
+whale | Stone harpoon tips from the 1800s have been found embedded in living bowhead whales.
+whale | Bowhead whales have blubber up to 50 centimeters thick to survive Arctic ice.
+whale | Bowhead whales can smash through sea ice 60 centimeters thick with their skulls.
+whale | Humpback whales are famous for their haunting, complex underwater songs.
+whale | Only male humpback whales sing long structured songs.
+whale | Humpback songs can last over 20 minutes and repeat for hours.
+whale | Humpback whale songs evolve each year and spread like pop hits across oceans.
+whale | Humpback whales have the longest flippers of any whale, up to 5 meters long.
+whale | Humpback whales breach completely out of the water despite weighing 35 tons.
+whale | Breaching may help whales communicate, dislodge barnacles, or play.
+whale | Humpback whales hunt using "bubble-net feeding."
+whale | Groups of humpbacks blow spiral curtains of bubbles to trap herring in a tight column.
+whale | Humpbacks then lunge upward through the bubble net with mouths wide open.
+whale | Every humpback whale's tail fluke has a unique black-and-white pattern.
+whale | Researchers catalog thousands of humpbacks using fluke photos.
+whale | Fin whales are the second-largest animals on Earth after blue whales.
+whale | Fin whales are nicknamed "greyhounds of the sea" for swimming up to 40 km/h.
+whale | Fin whales have asymmetrical jaw coloring—white on the right, dark on the left.
+whale | Gray whales make one of the longest mammal migrations, up to 20,000 km round-trip.
+whale | Gray whales feed in Arctic summers and calve in warm Mexican lagoons in winter.
+whale | Gray whales scoop sediment from the seafloor to filter out tiny amphipods.
+whale | Beluga whales are pure white as adults and live in Arctic waters.
+whale | Belugas are nicknamed "sea canaries" for their chirps, trills, and whistles.
+whale | Belugas have flexible necks that let them turn their heads left and right.
+whale | Belugas can change the shape of their forehead melon to make facial expressions.
+whale | Narwhals are Arctic whales famous for their long spiral tusk.
+whale | A narwhal's tusk is actually an overgrown left canine tooth up to 3 meters long.
+whale | Narwhal tusks contain millions of nerve endings that sense water salinity and temperature.
+whale | Medieval traders sold narwhal tusks as magical unicorn horns.
+whale | Minke whales are among the smallest baleen whales, around 8 to 10 meters long.
+whale | Sei whales are among the fastest baleen whales in the open ocean.
+whale | Bryde's whales live in warm tropical and subtropical seas year-round.
+whale | Blue whales eat up to 4 tons of tiny krill every single day during summer.
+whale | A blue whale's throat pleats expand like an accordion to hold 90 tons of water.
+whale | Despite its giant mouth, a blue whale's throat is only about the width of a soccer ball.
+whale | Blue whales cannot swallow anything much larger than a grapefruit.
+whale | Blue whales produce some of the loudest sounds in the animal kingdom, up to 188 decibels.
+whale | Low-frequency blue whale calls can travel over 800 kilometers underwater.
+whale | Sperm whale clicks reach up to 230 decibels, the loudest biological sound on Earth.
+whale | Sperm whale clans communicate using rhythmic click patterns called codas.
+whale | Researchers recently found phonetic-like structure in sperm whale codas.
+whale | Sperm whales sleep vertically, floating nose-up like giant underwater pillars.
+whale | Sperm whale vertical naps last only 10 to 15 minutes at a time.
+whale | Whales sleep with one brain hemisphere active so they remember to breathe.
+whale | Whales evolved from four-legged land mammals related to hippopotamuses.
+whale | Hippos are the closest living land relatives of whales.
+whale | Whales still have tiny hidden hip bones inside their bodies.
+whale | Whale gestation lasts between 10 and 18 months depending on species.
+whale | A newborn blue whale calf is already 7 meters long and weighs 2.5 tons.
+whale | Blue whale calves gain about 90 kilograms every single day while nursing.
+whale | Whale milk has up to 50 percent fat, resembling thick toothpaste so it doesn't dissolve.
+whale | Whales give birth in warm tropical waters where newborn calves stay warm.
+whale | Mother whales fast for months while nursing calves in breeding grounds.
+whale | Whales are called "ecosystem engineers" of the ocean.
+whale | Whales feed in deep water and release nutrient-rich poop near the surface.
+whale | This "whale pump" fertilizes phytoplankton blooms that absorb massive carbon dioxide.
+whale | Phytoplankton produce at least half of the oxygen humans breathe.
+whale | When a whale dies and sinks, it creates a deep-sea oasis called a "whale fall."
+whale | A single whale fall can feed deep-sea worms, crabs, and sharks for over 50 years.
+whale | One large whale sequesters roughly 33 tons of carbon over its lifetime.
+whale | Whales have smooth, rubbery skin often colonized by harmless whale barnacles.
+whale | Right whales have rough white patches on their heads called callosities.
+whale | Right whales were named by whalers as the "right" whales to hunt because they floated.
+whale | North Atlantic right whales are critically endangered, with fewer than 360 left.
+whale | Commercial whaling drove many whale species to the brink of extinction in the 1900s.
+whale | The International Whaling Commission banned commercial whaling in 1986.
+whale | Humpback whale populations have rebounded strongly since the whaling ban.
+whale | Blue whale numbers are slowly recovering, now estimated at 10,000 to 25,000.
+whale | Ship strikes are one of the leading causes of death for large whales today.
+whale | Entanglement in commercial fishing ropes and crab traps injures many whales.
+whale | Ocean shipping noise shrinks the distance over which whales can hear each other.
+whale | Slowing ships in whale migration zones dramatically reduces fatal collisions.
+whale | Ambergris is a rare waxy substance produced in the digestive tract of sperm whales.
+whale | Ambergris forms around indigestible squid beaks and is prized in luxury perfumery.
+whale | Sperm whales have a giant oil-filled organ in their heads called the spermaceti organ.
+whale | The spermaceti organ focuses echolocation clicks and may help control buoyancy.
+whale | Herman Melville's classic novel Moby-Dick was inspired by a real white sperm whale.
+whale | The real whaleship Essex was rammed and sunk by a sperm whale in 1820.
+whale | Whales appear in Indigenous Pacific Northwest totems, Maori legends, and Inuit folklore.
+whale | Blue whales and Bryde's whales can be spotted off Sri Lanka and India's west coast.
+whale | The Arabian Sea hosts a unique non-migratory population of humpback whales.
+whale | World Whale Day is celebrated every third Sunday of February.
+whale | Whales have virtually no sense of smell, except faint smell receptors in some baleen species.
+whale | Whales have waxy ear plugs that grow in alternating light and dark layers.
+whale | Scientists read whale ear plugs like tree rings to learn age and stress history.
+whale | Whales can survive without drinking seawater by extracting water from food and fat.
+whale | During deep dives, a blue whale's heart rate drops as low as 2 beats per minute.
+whale | At the surface, a blue whale's heart rate speeds up to 37 beats per minute.
+whale | Whale tails are called flukes and move up and down to propel them forward.
+whale | Whales cannot breathe through their mouths; their windpipe connects only to the blowhole.
+whale | Separate airways let whales open their mouths underwater without choking.
+whale | Whale ribs are flexible so their chests can compress safely under crushing deep-sea pressure.
+whale | Beaked whales are among the least-seen mammals on Earth because they stay deep offshore.
+whale | Omura's whale was only confirmed as a distinct species in 2003.
+whale | Rice's whale in the Gulf of Mexico was officially named a new species in 2021.
+whale | Fewer than 100 Rice's whales are thought to exist in the wild.
+whale | Beluga whales molt their yellowed outer skin each summer by rubbing on river gravel.
+whale | Narwhals have been observed tapping Arctic cod with their tusks to stun them.
+whale | Humpback whales have been filmed shielding seals from hunting orcas.
+whale | Scientists still debate whether humpback rescues are altruism or instinctive anti-orca behavior.
+whale | Whale watchers call vertical peeking out of the water "spyhopping."
+whale | Whales spyhop to look around above the ocean surface.
+whale | Slapping tail flukes on the surface is called lobtailing.
+whale | Pectoral fin slapping creates loud splashes heard across miles underwater.
+whale | Some whales live in pods, while giant baleen whales are often solitary travelers.
+whale | Blue whales can travel across entire oceans without stopping to rest for weeks.
+whale | Fin whales can hybridize with blue whales on rare occasions.
+whale | Whale fossils have been discovered high in the Andes and Himalayan foothills.
+whale | Mountain whale fossils prove those regions were once ancient ocean floors.
+whale | Whales have tiny hair follicles called tubercles on their heads in humpbacks.
+whale | Each humpback tubercle contains a sensitive hair that detects water currents.
+whale | Bumpy edges on humpback flippers inspired more efficient wind turbine blades.
+whale | Whale bone was once used to make corset stays and umbrella ribs before plastics.
+whale | Whale oil lit streetlamps across Europe and America in the 18th and 19th centuries.
+whale | Petroleum discovery in 1859 helped reduce global demand for whale lamp oil.
+whale | Drones are now used to collect whale "snot" from spouts for harmless DNA testing.
+whale | Blow sampling checks whale hormones, stress, and health without touching them.
+whale | Underwater hydrophones track whale migrations across entire ocean basins.
+whale | Acoustic buoys alert cargo ships in real time when endangered whales are nearby.
+whale | Right whales have the largest testicles of any animal on Earth.
+whale | Southern right whales gather in sheltered bays of Argentina, South Africa, and Australia.
+whale | Pygmy blue whales are a smaller subspecies living mainly in the Indian Ocean.
+whale | Dwarf sperm whales can release a cloud of reddish-brown ink like squid to escape predators.
+whale | Pygmy sperm whales also squirt dark ink clouds in the deep sea.
+whale | Whales shed skin cells that provide food for small reef and pelagic fish.
+whale | Some whales suffer sunburn on their backs during calm sunny days at the surface.
+whale | Blue whales tan slightly by increasing melanin pigment in their skin during summer.
+whale | Whales have spindle neurons in their brains linked to emotion and social awareness.
+whale | Whales have been observed mourning deceased calves for days.
+whale | Whales can migrate with pinpoint accuracy using magnetic fields and ocean currents.
+whale | Gray whales have the smallest brain-to-body ratio among baleen whales but stellar navigation.
+whale | Bowhead whales sing dozens of different songs each Arctic winter.
+whale | Humpback whales in the Southern Hemisphere migrate from Antarctica to tropical reefs.
+whale | Some humpbacks travel over 8,000 kilometers one way between feeding and breeding zones.
+whale | Whale watching is a multi-billion-dollar sustainable industry in over 100 countries.
+whale | Whales have thick arteries that cushion blood pressure spikes during deep dives.
+whale | Special blood vessel networks called retia mirabilia protect whale brains from pressure pulses.
+whale | Whales rarely get cancer despite having trillions more cells than humans.
+whale | Bowhead whales possess extra DNA-repair genes that protect against cancer and aging.
+whale | Scientists study whale genetics to unlock secrets of human longevity and cancer resistance.
+whale | The "52-hertz whale" is a famous lonely whale singing at an unusual frequency in the Pacific.
+whale | Whale blubber acts as both thermal insulation and a long-term energy battery.
+whale | Fasting migrating whales can lose up to a third of their body weight in one season.
+whale | Whales can glide effortlessly for hundreds of meters with a single tail stroke.
+whale | Female baleen whales are slightly larger than males of the same species.
+whale | Male sperm whales are much larger than female sperm whales.
+whale | Adult male sperm whales can reach 18 meters, while females average 11 meters.
+whale | Female sperm whales live in warm tropical family pods, while old bulls roam icy poles.
+whale | Sperm whales often bear circular suction-cup scars from giant squid battles.
+whale | Whales have survived tens of millions of years of ocean change.
+whale | Protecting whale migration corridors safeguards entire marine food webs.
+whale | Whales are gentle titans whose survival keeps Earth's oceans thriving.
+whale | Hearing a live whale song underwater is one of the most unforgettable sounds on Earth.
+whale | Whales inspire art, music, science, and conservation worldwide.
+whale | Every whale breach reminds us how much wonder still lives beneath the waves.
+whale | Whales remain the grandest living travelers of the blue planet.
+whale | Clean, quiet oceans give whales the best chance to flourish for centuries to come.
