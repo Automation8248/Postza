@@ -198,3 +198,200 @@ elephant | Elephants can hear each other's calls from up to 10 kilometers away o
 elephant | Elephants are among the most socially complex animals on Earth.
 elephant | Protecting elephants also protects thousands of other forest and savanna species.
 elephant | Every elephant's ear vein pattern and notches are as unique as human fingerprints.
+tiger | Tigers are the largest wild cats in the world.
+tiger | Tigers belong to the genus Panthera.
+tiger | The scientific name of the tiger is Panthera tigris.
+tiger | Tigers are native exclusively to Asia.
+tiger | Wild tigers do not live naturally in Africa.
+tiger | Every tiger has a completely unique stripe pattern.
+tiger | Tiger stripes are as unique as human fingerprints.
+tiger | A tiger's stripes are printed on its skin as well as its fur.
+tiger | If you shaved a tiger, its striped pattern would still be visible.
+tiger | Scientists identify individual wild tigers using camera-trap stripe patterns.
+tiger | Tiger stripes act as camouflage in tall grass and dappled forest shadows.
+tiger | Prey animals like deer are red-green colorblind, making orange fur look green.
+tiger | There are six surviving tiger subspecies today.
+tiger | The surviving subspecies are Bengal, Siberian, Sumatran, Malayan, Indochinese, and South China.
+tiger | Three tiger subspecies went extinct in the 20th century.
+tiger | The extinct subspecies are the Bali, Javan, and Caspian tigers.
+tiger | The Siberian, or Amur, tiger is the largest living tiger subspecies.
+tiger | Adult male Siberian tigers can weigh over 300 kilograms.
+tiger | The Sumatran tiger is the smallest surviving tiger subspecies.
+tiger | Sumatran tigers have narrower stripes and thicker cheek ruffs.
+tiger | The Royal Bengal tiger is the most numerous tiger subspecies.
+tiger | India is home to more than 70 percent of the world's wild tigers.
+tiger | The Bengal tiger is the national animal of both India and Bangladesh.
+tiger | Project Tiger was launched in India in 1973.
+tiger | India now has over 50 protected Tiger Reserves across the country.
+tiger | Madhya Pradesh is famously known as the "Tiger State of India."
+tiger | Kanha, Bandhavgarh, Pench, and Ranthambore are iconic Indian tiger parks.
+tiger | The Sundarbans mangrove forest is home to swimming Bengal tigers.
+tiger | Unlike most domestic cats, tigers love water.
+tiger | Tigers are powerful swimmers and often cool off in forest pools and rivers.
+tiger | Tigers have partially webbed toes that help them swim efficiently.
+tiger | Tigers can swim up to 6 kilometers across wide rivers without resting.
+tiger | Tigers are solitary animals except for mothers raising cubs.
+tiger | Each adult tiger fiercely defends a large territory.
+tiger | A male tiger's territory can overlap with several females' territories.
+tiger | Tigers mark territory with scent spray, urine, and scratch marks on trees.
+tiger | Tiger urine smells faintly like buttered popcorn to humans.
+tiger | Tigers are ambush predators that stalk prey silently before pouncing.
+tiger | Soft padded paws let tigers creep noiselessly over dry forest leaves.
+tiger | Tigers rely on stealth rather than long-distance chases.
+tiger | Only about 1 in 10 to 1 in 20 tiger hunts succeeds.
+tiger | Tigers can sprint at speeds up to 65 km/h in short bursts.
+tiger | Tigers can leap horizontally up to 10 meters in a single bound.
+tiger | Tigers can jump vertically up to 5 meters high.
+tiger | A tiger's bite force reaches about 1,050 pounds per square inch.
+tiger | Tiger canine teeth can grow up to 10 centimeters long.
+tiger | Tigers have the longest canine teeth of any living feline.
+tiger | Tigers kill large prey by biting the throat or back of the neck.
+tiger | Tigers have special pressure-sensing nerves in their canines to locate vertebrae.
+tiger | Tigers are obligate carnivores that eat meat exclusively.
+tiger | Common tiger prey includes chital deer, sambar deer, wild boar, and gaur.
+tiger | Tigers can drag carcasses heavier than themselves into thick cover.
+tiger | A hungry tiger can eat up to 40 kilograms of meat in one sitting.
+tiger | After a huge meal, a tiger may not need to eat again for several days.
+tiger | Tigers hide leftover prey under leaves and return to it over several days.
+tiger | Tigers have rough tongues covered in backward-facing spines called papillae.
+tiger | Sandpaper-like tiger tongues strip flesh off bones and groom fur cleanly.
+tiger | Tigers have retractable claws up to 10 centimeters long.
+tiger | Retracting claws while walking keeps them razor-sharp for hunting.
+tiger | Tigers sharpen their claws by scratching tree trunks.
+tiger | Tigers have white spots on the backs of their ears called ocelli.
+tiger | White ear spots look like eyes to deter attacks from behind.
+tiger | Ear spots also help cubs follow their mother through dark undergrowth.
+tiger | Tigers have round pupils rather than vertical slit pupils.
+tiger | Tigers have night vision about six times better than humans.
+tiger | A reflective layer behind the retina called the tapetum lucidum boosts night vision.
+tiger | Tigers hunt mostly at dawn, dusk, and during the night.
+tiger | A tiger's roar can be heard up to 3 kilometers away.
+tiger | Tiger roars contain low-frequency infrasound that can momentarily startle prey.
+tiger | Tigers cannot purr continuously like house cats.
+tiger | Instead of purring, friendly tigers make a soft snorting sound called chuffing.
+tiger | Mothers chuff gently to reassure their cubs.
+tiger | Tigers can mimic the mating calls of sambar deer to lure prey closer.
+tiger | Tigers sleep or rest for 16 to 20 hours a day.
+tiger | Tigers have muscular hind legs longer than their front legs for leaping.
+tiger | A tiger's tail is about 1 meter long and acts as a rudder while turning fast.
+tiger | Tigers communicate mood by flicking or holding their tails upright.
+tiger | Tigers have thick whiskers that help them judge gap widths in the dark.
+tiger | Tiger pregnancy lasts about 3.5 months, or roughly 103 days.
+tiger | A tigress typically gives birth to 2 to 4 cubs per litter.
+tiger | Newborn tiger cubs weigh only about 1 kilogram.
+tiger | Tiger cubs are born completely blind and helpless.
+tiger | Cubs open their eyes after 1 to 2 weeks.
+tiger | Mother tigers raise cubs completely alone without help from males.
+tiger | Cubs begin eating meat at around 2 months of age.
+tiger | Young tigers learn stalking and hunting skills through play-fighting.
+tiger | Tiger cubs stay with their mother for about 2 years before dispersing.
+tiger | Female tigers often settle in territories near their mothers.
+tiger | Young male tigers travel far to find vacant territories.
+tiger | Wild tigers typically live 10 to 15 years.
+tiger | Captive tigers can live 20 to 25 years.
+tiger | White tigers are not a separate species or albinos.
+tiger | White tigers are Bengal tigers with a rare recessive gene for pale fur.
+tiger | White tigers have icy blue eyes and dark chocolate stripes.
+tiger | Golden tabby tigers are an even rarer genetic color variation.
+tiger | Black pseudo-melanistic tigers with thick merged stripes live in Similipal, Odisha.
+tiger | Tigers and lions can interbreed in captivity to produce ligers and tigons.
+tiger | A liger has a lion father and tiger mother and is the largest living cat.
+tiger | A tigon has a tiger father and lion mother.
+tiger | Ligers and tigons do not occur in the wild because habitats rarely overlap.
+tiger | Tigers have a heavier brain than lions of similar size.
+tiger | Tigers have strong short-term memory, far sharper than many other mammals.
+tiger | Tigers are top apex predators that keep herbivore populations balanced.
+tiger | Healthy tiger populations indicate healthy forests and clean watersheds.
+tiger | Tigers can survive in tropical jungles, mangroves, grasslands, and snowy taiga.
+tiger | Siberian tigers grow thick pale winter coats to endure minus 40 degrees Celsius.
+tiger | Tigers can climb trees when young, though heavy adults rarely climb.
+tiger | Tigers rarely attack humans unless injured, cornered, or habituated.
+tiger | In the Sundarbans, fishermen sometimes wear masks on the back of their heads.
+tiger | Masks deter tigers, which prefer attacking from behind.
+tiger | Around 100,000 wild tigers roamed Asia a century ago.
+tiger | By 2010, wild tiger numbers fell to roughly 3,200 globally.
+tiger | Thanks to conservation, global wild tiger numbers have climbed above 5,500.
+tiger | India's wild tiger population rose to over 3,600 in recent censuses.
+tiger | Nepal nearly tripled its wild tiger population in a little over a decade.
+tiger | Bhutan also recorded steady growth in high-altitude wild tigers.
+tiger | Poaching for skins and traditional medicine remains a serious threat.
+tiger | Habitat fragmentation isolates tiger populations and limits genetic diversity.
+tiger | Wildlife corridors allow tigers to move safely between reserves.
+tiger | International Tiger Day is celebrated every year on July 29.
+tiger | Tigers are listed as Endangered on the IUCN Red List.
+tiger | In Hindu mythology, Goddess Durga rides a tiger or lion.
+tiger | The tiger represents power, courage, and protection in Asian cultures.
+tiger | The Year of the Tiger is one of the 12 signs of the Chinese zodiac.
+tiger | Tigers appear on the coats of arms of Malaysia and Singapore.
+tiger | Shere Khan is the famous tiger character in Rudyard Kipling's The Jungle Book.
+tiger | Richard Parker is the Bengal tiger in the novel and film Life of Pi.
+tiger | Tigger is the bouncy tiger character in Winnie-the-Pooh.
+tiger | Tipu Sultan was famously known as the "Tiger of Mysore."
+tiger | Tigers have saliva with mild antiseptic properties for licking wounds.
+tiger | A tiger's forelegs are packed with dense muscle capable of breaking a cow's neck with one swipe.
+tiger | Tigers can balance on their hind legs briefly during territorial fights.
+tiger | Tigers have a small white chin and white belly fur.
+tiger | Tigers have broad faces with long ruff fur around the cheeks in males.
+tiger | Male tigers are significantly larger and heavier than females.
+tiger | Tigers can travel 10 to 20 kilometers in a single night patrolling territory.
+tiger | Tigers prefer walking along dirt roads and riverbanks to save energy.
+tiger | A tiger's pugmark (footprint) is huge—up to 15 centimeters across.
+tiger | Wildlife trackers tell male and female tigers apart by pugmark shape.
+tiger | Male tiger pugmarks are more square, while female pugmarks are slightly elongated.
+tiger | Tigers have five toes on their front paws and four on their back paws.
+tiger | The fifth front toe is a dewclaw used to grip struggling prey.
+tiger | Tigers have an extremely flexible spine that acts like a spring while running.
+tiger | Tigers lack a collarbone, allowing longer strides and wider shoulder reach.
+tiger | Instead of a solid collarbone, a tiny floating bone sits inside the shoulder muscle.
+tiger | Tigers have a specialized flehmen grimace to analyze scents in the air.
+tiger | Tigers curl back their upper lip to draw scents into the Jacobson's organ.
+tiger | Tigers have excellent hearing and can detect high-pitched ultrasonic sounds.
+tiger | Tigers swivel their rounded ears like radar dishes to pinpoint rustling prey.
+tiger | Tigers prefer hunting alone to avoid sharing kills with rivals.
+tiger | Rarely, tigers tolerate each other peacefully at a very large carcass.
+tiger | Male tigers occasionally allow their own cubs to eat first at a kill.
+tiger | Tigers are known to steal kills from leopards and sloth bears.
+tiger | Leopards often haul their prey up into trees to keep it away from tigers.
+tiger | Wild dogs called dholes sometimes challenge tigers in large packs.
+tiger | Adult Indian elephants and rhinos are generally too large for tigers to attack.
+tiger | Tigers have been spotted at elevations over 4,000 meters in Bhutan and Sikkim.
+tiger | Tigers can survive in dry deciduous forests like Ranthambore and Sariska.
+tiger | Machli, the "Queen of Ranthambore," was one of the most photographed tigers ever.
+tiger | Machli famously fought and killed a 4-meter mugger crocodile.
+tiger | Collarwali, a tigress in Pench National Park, gave birth to 29 cubs in her lifetime.
+tiger | Tigers shed their coats twice a year in colder northern climates.
+tiger | Siberian tigers have a thick layer of belly fat up to 5 centimeters deep for winter.
+tiger | Tigers have a distinct forehead stripe pattern that resembles the Chinese character for "king."
+tiger | The Chinese character "Wang" (king) looks remarkably like a tiger's brow markings.
+tiger | Tigers can live without drinking for a few days if prey provides moisture.
+tiger | In hot Indian summers, tigers soak in waterholes for hours at midday.
+tiger | Tigers have a resting heart rate of about 50 to 70 beats per minute.
+tiger | A tiger's tongue is so rough it could lick paint off wood.
+tiger | Tigers cannot taste sweetness due to a genetic mutation in their taste receptors.
+tiger | Tigers are among the fastest-growing cubs among big cats.
+tiger | By age one, a tiger cub can already hunt small prey independently.
+tiger | Tigers often play with floating logs and splashes in forest streams.
+tiger | Tigers have been captured on camera rubbing against scent-marked trees.
+tiger | Rangers use drones and AI-powered cameras to guard tigers against poachers.
+tiger | Forensic DNA testing helps authorities trace seized tiger products to specific forests.
+tiger | Ecotourism in Indian tiger reserves supports thousands of local families.
+tiger | Tigers have existed as a distinct species for roughly 2 million years.
+tiger | Ancient cave paintings in India depict tigers alongside early humans.
+tiger | The South China tiger is believed to be functionally extinct in the wild.
+tiger | Malayan tigers number fewer than 200 individuals in the wild.
+tiger | Sumatran tigers number around 400 to 600 individuals in the wild.
+tiger | Amur tigers have recovered from fewer than 40 in the 1940s to over 500 today.
+tiger | Tigers require vast prey bases—about 50 large prey animals per tiger per year.
+tiger | A single tiger eats roughly one deer-sized animal per week.
+tiger | Tigers always start eating a fresh kill from the hindquarters first.
+tiger | Tigers lick their paws clean after eating to remove blood and scent.
+tiger | Tigers stretch vigorously after waking up to keep muscles limber.
+tiger | Tigers have amber or yellow eyes, while white tigers have blue eyes.
+tiger | Tigers are silent walkers but vocal during mating season.
+tiger | A tigress calls repeatedly to advertise she is ready to mate.
+tiger | Tigers rarely fight to the death; most disputes end with displays and roars.
+tiger | Tigers are icons of wilderness conservation across the globe.
+tiger | Saving tigers helps protect Asia's last great intact forests.
+tiger | Tigers are symbols of agility, focus, and quiet power.
+tiger | Seeing a wild tiger in its natural habitat is one of nature's rarest thrills.
+tiger | Tigers remain the undisputed rulers of Asia's jungles.
