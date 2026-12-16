@@ -1,0 +1,200 @@
+dolphin | Dolphins are marine mammals, not fish.
+dolphin | Dolphins belong to the order Cetacea.
+dolphin | There are about 40 species of dolphins.
+dolphin | The orca, or killer whale, is the largest dolphin species.
+dolphin | Maui's dolphin is one of the smallest and rarest dolphins.
+dolphin | Dolphins breathe air through a blowhole on top of their heads.
+dolphin | Dolphins must surface regularly to breathe.
+dolphin | Dolphins are voluntary breathers, not automatic breathers.
+dolphin | Dolphins sleep with one half of their brain awake.
+dolphin | Unihemispheric sleep lets dolphins breathe and watch for predators.
+dolphin | Dolphins keep one eye open while sleeping.
+dolphin | Dolphins use echolocation to navigate and hunt.
+dolphin | Dolphins emit clicks from their forehead melon.
+dolphin | Echoes return through the dolphin's lower jaw to its inner ear.
+dolphin | Echolocation lets dolphins see through murky water.
+dolphin | Dolphins can detect small fish buried under sand.
+dolphin | Dolphins have unique signature whistles that act like names.
+dolphin | Dolphins call each other by mimicking signature whistles.
+dolphin | Dolphins remember signature whistles for over 20 years.
+dolphin | Dolphins live in social groups called pods.
+dolphin | Pods usually contain 2 to 30 dolphins.
+dolphin | Superpods can gather over 1,000 dolphins together.
+dolphin | Bottlenose dolphins are the most widely studied species.
+dolphin | Bottlenose dolphins can swim up to 35 km/h.
+dolphin | Common dolphins can reach speeds over 50 km/h.
+dolphin | Dolphins have streamlined bodies that reduce water drag.
+dolphin | Dolphins shed their outer skin layer every two hours.
+dolphin | Rapid skin shedding keeps dolphin skin smooth and fast.
+dolphin | Dolphins have thick blubber beneath their skin for warmth.
+dolphin | Dolphins do not have hair as adults, only tiny whiskers at birth.
+dolphin | Dolphins have conical teeth for grasping slippery prey.
+dolphin | Dolphins do not chew their food; they swallow it whole.
+dolphin | Bottlenose dolphins have about 80 to 100 teeth.
+dolphin | Spinner dolphins can have over 200 teeth.
+dolphin | Dolphin teeth grow in one permanent set for life.
+dolphin | Scientists can estimate a dolphin's age from tooth growth rings.
+dolphin | Dolphins have two stomachs, one for storing and one for digesting food.
+dolphin | Dolphins eat fish, squid, and crustaceans.
+dolphin | Dolphins get most of their fresh water from the fish they eat.
+dolphin | Dolphins do not drink seawater.
+dolphin | Dolphin kidneys are specially adapted to conserve water.
+dolphin | Dolphins hunt cooperatively by herding fish into bait balls.
+dolphin | Some dolphins create mud rings to trap jumping fish.
+dolphin | Bottlenose dolphins in Australia use sea sponges as tools.
+dolphin | Sponging protects a dolphin's snout while foraging on the seafloor.
+dolphin | Mothers teach sponge-tool use to their daughters.
+dolphin | Dolphins in Brazil cooperate with fishermen to catch mullet.
+dolphin | Dolphins signal fishermen when to cast their nets.
+dolphin | Dolphins can recognize themselves in mirrors.
+dolphin | Mirror self-recognition indicates high self-awareness.
+dolphin | Dolphins have one of the highest brain-to-body ratios among animals.
+dolphin | A bottlenose dolphin brain is larger than a human brain.
+dolphin | Dolphin brains have deeply folded cerebral cortexes.
+dolphin | Dolphins can understand complex syntax in artificial languages.
+dolphin | Dolphins can imitate human movements and sounds.
+dolphin | Dolphins show empathy and help injured pod members surface.
+dolphin | Dolphins have been seen protecting swimmers from sharks.
+dolphin | Dolphins sometimes play with seaweed and shells.
+dolphin | Dolphins blow bubble rings underwater and swim through them.
+dolphin | Dolphins surf in ocean waves and boat wakes.
+dolphin | Bow-riding saves dolphins energy while swimming.
+dolphin | Spinner dolphins can spin up to seven times in a single leap.
+dolphin | Dolphins leap out of water in a motion called porpoising.
+dolphin | Porpoising lets dolphins breathe while traveling fast.
+dolphin | Dolphins can jump up to 6 meters into the air.
+dolphin | Dolphins have excellent eyesight both underwater and above water.
+dolphin | Dolphins can move their two eyes independently.
+dolphin | Dolphins lack a sense of smell.
+dolphin | Dolphins have a strong sense of taste.
+dolphin | Dolphins can taste salty, bitter, sour, and possibly fatty flavors.
+dolphin | Dolphins have a very sensitive sense of touch.
+dolphin | Dolphins rub flippers and bodies to bond socially.
+dolphin | Dolphins have no external ear flaps.
+dolphin | Dolphin hearing is far more sensitive than human hearing.
+dolphin | Dolphins hear frequencies up to 150,000 Hz.
+dolphin | Humans hear up to about 20,000 Hz.
+dolphin | Dolphins live in all oceans worldwide.
+dolphin | Some dolphins live in freshwater rivers.
+dolphin | The Ganges river dolphin is India's national aquatic animal.
+dolphin | The Ganges river dolphin is nearly blind and relies on echolocation.
+dolphin | Ganges river dolphins swim on their sides in shallow rivers.
+dolphin | The Indus river dolphin lives in Pakistan and northwestern India.
+dolphin | The Amazon river dolphin is called the boto.
+dolphin | Amazon river dolphins often turn bright pink with age.
+dolphin | River dolphins have unfused neck vertebrae for turning tightly.
+dolphin | Ocean dolphins have fused neck vertebrae for stability at speed.
+dolphin | The Yangtze river dolphin, or baiji, is functionally extinct.
+dolphin | Irrawaddy dolphins live in coastal waters and rivers of South Asia.
+dolphin | Irrawaddy dolphins have rounded foreheads without a long beak.
+dolphin | Chilika Lake in Odisha is famous for Irrawaddy dolphins.
+dolphin | Irrawaddy dolphins spit streams of water to herd fish.
+dolphin | Orcas live in every ocean from the Arctic to Antarctica.
+dolphin | Orcas hunt in coordinated matriarchal pods.
+dolphin | Different orca pods have distinct vocal dialects.
+dolphin | Pilot whales are actually large members of the dolphin family.
+dolphin | False killer whales are also members of the dolphin family.
+dolphin | Risso's dolphins have blunt heads and white scar patterns.
+dolphin | Hector's dolphins live only around New Zealand.
+dolphin | Hector's dolphins have rounded Mickey-Mouse-shaped dorsal fins.
+dolphin | Commerson's dolphins have striking black-and-white markings.
+dolphin | Hourglass dolphins live in cold Antarctic waters.
+dolphin | Atlantic spotted dolphins develop more spots as they grow older.
+dolphin | Pantropical spotted dolphins are among the most abundant dolphins.
+dolphin | Striped dolphins are famous for high acrobatic leaps.
+dolphin | Dusky dolphins perform synchronized backflips in New Zealand.
+dolphin | Pacific white-sided dolphins live in cool North Pacific waters.
+dolphin | Rough-toothed dolphins have narrow, sloping heads.
+dolphin | Fraser's dolphins live in deep tropical waters.
+dolphin | Melon-headed whales are small oceanic dolphins.
+dolphin | Pygmy killer whales are rare members of the dolphin family.
+dolphin | Dolphin gestation lasts 10 to 12 months in most species.
+dolphin | Orca gestation lasts about 17 months.
+dolphin | Dolphins give birth to a single calf at a time.
+dolphin | Dolphin calves are born tail-first to prevent drowning.
+dolphin | Mothers immediately push newborns to the surface for their first breath.
+dolphin | Dolphin milk is thick and rich in fat.
+dolphin | Calves nurse underwater by curling their tongues into a straw.
+dolphin | Dolphin calves stay with their mothers for 3 to 6 years.
+dolphin | Female dolphins act as midwives during births.
+dolphin | Dolphin mothers teach calves hunting and social skills.
+dolphin | Male dolphins form lifelong alliances called coalitions.
+dolphin | Dolphin coalitions cooperate to defend territory and mates.
+dolphin | Bottlenose dolphins can live 40 to 60 years in the wild.
+dolphin | Female orcas can live over 80 years.
+dolphin | Orcas are one of the few mammals that experience menopause.
+dolphin | Grandmother orcas lead pods to salmon feeding grounds.
+dolphin | Dolphins have a dorsal fin that stabilizes swimming.
+dolphin | Each dolphin's dorsal fin has unique notches and scars.
+dolphin | Researchers identify wild dolphins by dorsal fin photos.
+dolphin | Dolphins steer with their pectoral flippers.
+dolphin | Dolphin flippers contain the same five finger bones as human hands.
+dolphin | Dolphins propel themselves with up-and-down strokes of their tail fluke.
+dolphin | Fish move their tails side to side, while dolphins move theirs up and down.
+dolphin | Dolphin flukes have no bones, only dense connective tissue.
+dolphin | Dolphins evolved from land-dwelling hoofed mammals about 50 million years ago.
+dolphin | Pakicetus was an early terrestrial ancestor of dolphins and whales.
+dolphin | Dolphins still have tiny vestigial pelvic bones inside their bodies.
+dolphin | Dolphins have a resting heart rate that slows during deep dives.
+dolphin | Slowing the heart rate conserves oxygen underwater.
+dolphin | Bottlenose dolphins can dive over 300 meters deep.
+dolphin | Dolphins can hold their breath for 8 to 15 minutes.
+dolphin | Dolphins exchange up to 80 percent of air in their lungs per breath.
+dolphin | Humans exchange only about 15 to 20 percent of lung air per breath.
+dolphin | Dolphin muscles store extra oxygen using a protein called myoglobin.
+dolphin | Dolphins can collapse their lungs safely during deep dives.
+dolphin | Lung collapse prevents nitrogen bubbles and decompression sickness.
+dolphin | Dolphins can heal from deep shark bites remarkably quickly.
+dolphin | Dolphin blubber contains natural antimicrobial compounds.
+dolphin | Dolphins rarely get severe infections from open wounds.
+dolphin | Dolphins do not feel pain the same way humans do during wound healing.
+dolphin | Dolphins can regulate body temperature through blood vessels in fins.
+dolphin | Countercurrent heat exchange keeps dolphins warm in cold water.
+dolphin | Dolphins communicate using whistles, clicks, chirps, and burst pulses.
+dolphin | Dolphins slap their tails on the water to warn or stun fish.
+dolphin | Dolphins clap their jaws together to show annoyance.
+dolphin | Dolphins can distinguish between geometric shapes using echolocation.
+dolphin | Dolphins can sense weak electric fields with pits on their snouts.
+dolphin | Electroreception helps Guiana dolphins detect fish in mud.
+dolphin | Dolphins appear in ancient Greek coins and frescoes.
+dolphin | The Minoan palace of Knossos has a 3,500-year-old dolphin mural.
+dolphin | In Greek myth, dolphins were sacred to Apollo and Poseidon.
+dolphin | The constellation Delphinus represents a dolphin in the night sky.
+dolphin | Dolphins are featured in ancient Roman mosaics.
+dolphin | Sailors historically viewed dolphins as signs of good luck.
+dolphin | Navy programs have trained dolphins to locate underwater mines.
+dolphin | Trained dolphins have also helped recover lost military equipment.
+dolphin | Fishing nets are a major threat to wild dolphins.
+dolphin | Bycatch kills hundreds of thousands of dolphins and porpoises yearly.
+dolphin | Acoustic pingers on nets help warn dolphins away.
+dolphin | Ocean noise pollution interferes with dolphin echolocation.
+dolphin | Naval sonar and seismic surveys can disorient dolphins.
+dolphin | Plastic pollution harms dolphins when swallowed or entangled.
+dolphin | Chemical pollutants like PCBs accumulate in dolphin blubber.
+dolphin | Climate change shifts the fish populations dolphins rely on.
+dolphin | Dam construction fragments river dolphin habitats.
+dolphin | Boat propellers frequently injure coastal and river dolphins.
+dolphin | Marine protected areas help dolphin populations recover.
+dolphin | The Marine Mammal Protection Act safeguards dolphins in the US.
+dolphin | India declared the Ganges river dolphin a national symbol in 2009.
+dolphin | Vikramshila Gangetic Dolphin Sanctuary in Bihar protects river dolphins.
+dolphin | Porpoises are closely related to dolphins but are a different family.
+dolphin | Porpoises have spade-shaped teeth, while dolphins have cone-shaped teeth.
+dolphin | Porpoises have shorter snouts and triangular dorsal fins.
+dolphin | Dolphins are generally more vocal and acrobatic than porpoises.
+dolphin | Dolphins can recognize television images and follow gestures.
+dolphin | Dolphins have been observed passing pufferfish around gently.
+dolphin | Dolphins swim alongside migrating whales in the open sea.
+dolphin | Dolphins sometimes adopt orphaned calves from other pods.
+dolphin | Dolphins can grieve and carry deceased calves for days.
+dolphin | Dolphins synchronize their breathing when swimming side by side.
+dolphin | Synchronized swimming strengthens social bonds between dolphins.
+dolphin | Dolphins can produce up to 1,000 echolocation clicks per second.
+dolphin | A dolphin's blowhole is controlled by a strong muscular plug.
+dolphin | Water cannot enter a dolphin's lungs while diving.
+dolphin | Dolphins can dive right after exhaling or inhaling.
+dolphin | Dolphins have been documented migrating thousands of kilometers.
+dolphin | Wild dolphins can be spotted year-round in Goa and Odisha waters.
+dolphin | Dolphin watching is a major ecotourism industry worldwide.
+dolphin | Responsible wildlife tours keep boats at a safe distance from pods.
+dolphin | Dolphins remain one of the most intelligent creatures in the ocean.
