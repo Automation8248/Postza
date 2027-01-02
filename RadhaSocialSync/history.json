@@ -1,29 +1,5 @@
 [
     {
-        "photo": "pic1.jpg",
-        "title": "Beautiful Morning Vibes",
-        "caption": "Starting the day with positive energy! \u2728",
-        "date": "2026-10-04"
-    },
-    {
-        "photo": "Image_393.webp",
-        "title": "The Beauty of Finding Meaning Through Faith",
-        "caption": "Divine love makes every moment beautiful. \ud83d\udc95 Who feels the same?",
-        "date": "2026-10-04"
-    },
-    {
-        "photo": "Image_344.png",
-        "title": "The Magic of Spiritual Moments",
-        "caption": "Sometimes the best answer is a quiet prayer. \ud83d\udd4a\ufe0f\ud83d\ude4f",
-        "date": "2026-10-04"
-    },
-    {
-        "photo": "Image_259.jpg",
-        "title": "The Wonders of Faith and Patience",
-        "caption": "There is beauty in slowing down and remembering what matters. \ud83d\udd4a\ufe0f",
-        "date": "2026-10-04"
-    },
-    {
         "photo": "Image_428.png",
         "title": "The Joy of Spiritual Peace and Happiness",
         "caption": "Let your life be a reflection of compassion and devotion. \ud83c\udf38",
@@ -544,5 +520,11 @@
         "title": "The Beauty of Kirtan and Bhakti",
         "caption": "Let love be the answer you choose whenever possible. \ud83d\udc95",
         "date": "2027-01-01"
+    },
+    {
+        "photo": "Image_1641.jpg",
+        "title": "The Meaning of True Radha Rani Bhakti",
+        "caption": "Radhe Radhe! May happiness find its way to your heart. \ud83e\udeb7",
+        "date": "2027-01-02"
     }
 ]
